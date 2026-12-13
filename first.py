@@ -29,10 +29,3 @@ while a<=10000:
 a=10
 while a>=1:
     print("harshit")
-    
-
-    
-
-           
-
-      
